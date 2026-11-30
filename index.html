@@ -4,8 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bogart quiz app</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="/script.js" defer></script>
 </head>
 <body>
+    <div class="container">
+        <div class="screen active" id="start-screen">
+            <h1>Quiz ni Bogart</h1>
+            <p>Quiz ni Bogart</p>
+            <button id="start-btn">Start</button>
+        </div>
+
+        <div class="screen" id="quiz-screen">
+            <div class="quiz-header">
+                <h2 id="question-text"></h2>
+
+                <div class="quiz-info">
+                    <p>
+                        question of <span id="current-question">1</span>/<span id="total-question">5</span>
+                    </p>
+                    <p>
+                        Score: <span id="score">0</span>
+                    </p>
+                </div>
+            </div>
+
+            <div id="answers-container" class="answers-container">
+
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress" class="progress">
     
+                </div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h1>Quiz results</h1>
+            <div class="result-info">
+                <p>
+                    You scored <span id="final-score">0</span><span id="max-score"></span>
+                </p>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
