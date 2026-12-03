@@ -77,6 +77,22 @@ const startQuiz = () => {
     startScreen.classList.remove("active");
     quizScreen.classList.add("active");
 
+    showQuestion();
+};
+
+const showQuestion = () => {
+  answersDisabled = false;
+  const currentQuestion = quizQuestions[currentQuestionIndex];
+  currentQuestionSpan.textContent = currentQuestionIndex + 1;
+  const progressPercent = (currentQuestionIndex / quizQuestions.length) * 100;
+  progressBar.style.width = progressBar + "%";
+
+  answersContainer.innerHTML = "";
+
+  currentQuestion.answers.forEach(answer => {
+    const button = answer.createElement("button");
+    button.textContent = answer.text;
+  })
 }
 
 const restartQuiz = () => {
